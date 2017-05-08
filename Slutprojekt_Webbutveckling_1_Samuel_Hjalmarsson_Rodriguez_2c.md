@@ -36,6 +36,15 @@ desktop - 1359x794 pixlar
 
 3. Nu är jag klar med mainsidan på min hemsidai iphoneversionen och nästa delmål blir att göra de andra sidarna på min hemsida se bra ut i iphone versionen.
 
+2017-05-08
+
+1. Har nu anpassat alla html sidor till iphone versionen. Eftersom ala sidor har samma overlay och navigering så användes ungefär samma kod för att anpassa alla sidorna. Informationen i sidorna var dock olika, men sidorna är som en container för varje sida och jag behövde endast centrera sidorna i varje html för att alla sidor skulle anpassas som önskat. 
+Koden som anpassas för anpassas för iphone versionen anpassas även automatiskt till Nexus 5 versionen så inga ändringar i koden behövdes där för att anpassa till versionen Nexus 5x.
+
+2. Stötte på ett problem där när man ändrade hemsidan från desktop versionen till mobilversionen så blev elementen fel placerade av någon anledning men det löstes när efter att sidan "refreshades" så såg det bra ut igen.
+
+3. Nästa delmål är att använda spritesheet för min bilder och att validera min html och css.
+
 # **Utformning av sidan**
 
 **Omfattning**
