@@ -1,10 +1,10 @@
 # **Planeringsdokument**
 
-**Sitebeskrivning**
+## **Sitebeskrivning**
 
-**Utvalda enheter och orientering**
+## **Utvalda enheter och orientering**
 
-**Designskisser**
+## **Designskisser**
 
 # **Utvecklingsdagbok**
 
