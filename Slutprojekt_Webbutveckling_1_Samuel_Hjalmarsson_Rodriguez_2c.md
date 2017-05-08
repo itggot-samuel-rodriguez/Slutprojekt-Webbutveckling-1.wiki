@@ -18,6 +18,14 @@ desktop - 1359x794 pixlar
 
 # **Utvecklingsdagbok**
 
+2017-04-25
+
+1. Lade till media query i min css och började ändra storleken på navigationen och overlayen så den passade iphone-versionen.
+
+2. Stötte på problemet att overlayen var för stor även när jag ändrade storlek så jag var tvungen att göra om bilden i photoshop så blev mindre till bredden.
+
+3. Eftersom att min sida i iphone-versionen är placerad för långt till vänster så är nästa delmål att centrera divarna.
+
 # **Utformning av sidan**
 
 **Omfattning**
