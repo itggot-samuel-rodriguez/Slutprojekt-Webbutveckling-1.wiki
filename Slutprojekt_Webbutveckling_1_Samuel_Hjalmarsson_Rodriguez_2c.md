@@ -18,7 +18,7 @@ desktop - 1359x794 pixlar
 
 # **Utvecklingsdagbok**
 
-(Eftersom min hemsida var färdigställd i desktopversionen innan vi blev tilldelade slutprojektet i webbutveckling så återstår det endast i min utvecklingsdagbok att beskriva vilka ändringar som görs för att anpassa hemsidan till mobilversionerna)
+(Eftersom min hemsida var färdigställd i desktopversionen innan vi blev tilldelade slutprojektet i webbutveckling så återstår det endast i min utvecklingsdagbok att beskriva vilka ändringar som gjordes för att anpassa hemsidan till mobilversionerna)
 
 2017-04-25
 
