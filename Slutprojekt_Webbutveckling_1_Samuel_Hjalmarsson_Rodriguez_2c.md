@@ -18,6 +18,8 @@ desktop - 1359x794 pixlar
 
 # **Utvecklingsdagbok**
 
+(Eftersom min hemsida var färdigställd innan slutprojektet började så återstår det endast i min utvecklingsdagbok att beskriva vilka ändringar som görs för att anpassa hemsidan till mobilversionerna)
+
 2017-04-25
 
 1. Lade till media query i min css och började ändra storleken på navigationen och overlayen så den passade iphone-versionen.
