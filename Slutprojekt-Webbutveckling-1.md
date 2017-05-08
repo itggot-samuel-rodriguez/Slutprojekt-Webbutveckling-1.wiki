@@ -1,4 +1,4 @@
-#**Planeringsdokument**
+# **Planeringsdokument**
 
 **Sitebeskrivning**
 
@@ -6,8 +6,8 @@
 
 **Designskisser**
 
-**# Utvecklingsdagbok**
+# **Utvecklingsdagbok**
 
-**# Utformning av sidan**
+# **Utformning av sidan**
 
 
