@@ -24,9 +24,17 @@ desktop - 1359x794 pixlar
 
 1. Lade till media query i min css och började ändra storleken på navigationen och overlayen så den passade iphone-versionen.
 
-2. Stötte på problemet att overlayen var för stor även när jag ändrade storlek så jag var tvungen att göra om bilden i photoshop så blev mindre till bredden.
+2. Stötte på problemet att overlayen var för stor även när jag ändrade storlek så jag var tvungen att göra om bilden i photoshop så den blev mindre till bredden.
 
 3. Eftersom att min sida i iphone-versionen är placerad för långt till vänster så är nästa delmål att centrera divarna.
+
+2017-04-29
+
+1. Centrerade divarna i iphone versionen och gjorde sidan längre så att man kan scrolla på sidan och trigga igång scrollfunktionerna i javascriptet.
+
+2. Problemet som jag stötte på var att när jag gjorde sidan för lång, så triggades scrollfunktionen igång och sidan kunde scrollar båda vågrätt och lodrätt, när jag bara vill att man ska kunna scrolla lodrätt. Jag fick då göra sidan tillräckligt kort för att man endast ska kunna scrolla neråt och uppåt.
+
+3. Nu är jag klar med mainsidan på min hemsidai iphoneversionen och nästa delmål blir att göra de andra sidarna på min hemsida se bra ut i iphone versionen.
 
 # **Utformning av sidan**
 
