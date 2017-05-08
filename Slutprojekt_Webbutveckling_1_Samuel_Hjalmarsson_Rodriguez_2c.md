@@ -2,7 +2,7 @@
 
 ## **Sitebeskrivning**
 
-En site om en gammal cikus där man kan se deras kommande turnéer runt om i världen, man kan läsa läskiga historier m.m.
+En site om en gammal cikus där man kan se deras kommande turnéer runt om i världen, man kan läsa läskiga historier, kontakta dem och en se kort beskrivning om dem.
 
 ## **Utvalda enheter och orientering**
 
