@@ -53,6 +53,13 @@ Koden som anpassas för anpassas för iphone versionen anpassas även automatisk
 
 3. Nästa steg är att validera min html och css
 
+2017-05-16
+
+1. Laddade ner valideringsgenerator till min kod och koden är nu fullt validerad.
+
+2. Kom på att mitt program (Visual Studio Code) redan har ett automatiskt valideringsprogram och behövde egentligen int eladda ner "cssTree-Validator" men det fungerade ändå.
+
+3. Nästa steg är att göra en video med sharex som visar min hemsida på alla tre versioner (Desktop, iphone 6 och Nexus 5x).
 # **Utformning av sidan**
 
 **Omfattning**
