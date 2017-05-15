@@ -45,6 +45,14 @@ Koden som anpassas för anpassas för iphone versionen anpassas även automatisk
 
 3. Nästa delmål är att använda spritesheet för min bilder och att validera min html och css.
 
+2017-05-15
+
+1. Har nu lagt till sprite sheet i min kod så att mina slides istället för att vara flera bilder har gjorts om till att bli en bild och minskar därför antalet överföringar på min hemsida och gör det därför så att det går snabbare att komma in på hemsidan.
+
+2. stötte på ett problem där bilderna istället för att "slajda" in efter varandra låg under varandara och fungerade inte som en slide. Jag fick därför lägga in den nya sprite-classen i min javascript och därefter fungerade det. Fick även göra sidan lite längre eftersom den nya koden tog mer plats än den gamla.
+
+3. Nästa steg är att validera min html och css
+
 # **Utformning av sidan**
 
 **Omfattning**
