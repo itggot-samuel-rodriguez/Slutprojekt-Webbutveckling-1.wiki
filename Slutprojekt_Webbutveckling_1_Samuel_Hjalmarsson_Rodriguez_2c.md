@@ -60,20 +60,6 @@ Koden som anpassas för anpassas för iphone versionen anpassas även automatisk
 2. Kom på att mitt program (Visual Studio Code) redan har ett automatiskt valideringsprogram och behövde egentligen int eladda ner "cssTree-Validator" men det fungerade ändå.
 
 3. Nästa steg är att göra en video med sharex som visar min hemsida på alla tre versioner (Desktop, iphone 6 och Nexus 5x).
-# **Utformning av sidan**
 
-**Omfattning**
-
-**Bilder**
-
-**Anpassning till vald enhet**
-
-**Javascript**
-
-**Validering**
-
-**Optimering av överföring av resurser**
-
-# **Länkar**
 
 
