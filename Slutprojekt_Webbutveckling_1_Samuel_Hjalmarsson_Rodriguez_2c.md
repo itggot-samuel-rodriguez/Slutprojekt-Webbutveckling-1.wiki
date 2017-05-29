@@ -61,5 +61,11 @@ Koden som anpassas för anpassas för iphone versionen anpassas även automatisk
 
 3. Nästa steg är att göra en video med sharex som visar min hemsida på alla tre versioner (Desktop, iphone 6 och Nexus 5x).
 
+2017-05-29
 
+1. Jag är nu använt sharex för att visa hur min hemsida fungerar.
+
+2. Inga problem stöttes på.
+
+3. Är nu klar med slutprojektet och har även lämnat in det. Inget återstår. 
 
