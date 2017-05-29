@@ -14,7 +14,7 @@ desktop - 1359x794 pixlar
 
 ## **Designskisser**
 
-(lägg till skissbild)
+![](https://github.com/itggot-samuel-rodriguez/Slutprojekt-Webbutveckling-1/blob/master/original%20files/versioner.JPG)
 
 # **Utvecklingsdagbok**
 
